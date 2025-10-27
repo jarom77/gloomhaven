@@ -1,0 +1,24 @@
+/* General Reset */
+body, h1, h2, p, ul, a, button {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+* {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #ddd;
+}
+
+/* Body Style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #2d3d70;
+  background-image: url("https://jaromc.com/gloomhaven/images/bridge_bg.jpg");
+  background-size: cover;
+  background-position: bottom;
+  text-align: center;
+  color: #ddd;
+}
